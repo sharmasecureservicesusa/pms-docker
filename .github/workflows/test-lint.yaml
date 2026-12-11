@@ -47,6 +47,8 @@ jobs:
 
     - name: Set up helm-docs
       uses: gabe565/setup-helm-docs-action@d5c35bdc9133cfbea3b671acadf50a29029e87c2  # v1.0.4
+      with:
+        version: v1.14.2
 
     - name: Checkout source
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
