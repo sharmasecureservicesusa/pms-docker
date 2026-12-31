@@ -1,17 +1,7 @@
 name: Build Rolling Images
 
 # yamllint disable-line rule:truthy
-on:
-  workflow_dispatch:
-  push:
-    branches:
-    - master
-    paths:
-    - 'Dockerfile'
-    - '.dockerignore'
-    - 'root/**'
-    - '.github/workflows/image.yaml'
-
+on: workflow_dispatch
 concurrency:
   group: ${{ github.workflow }}
   cancel-in-progress: false
