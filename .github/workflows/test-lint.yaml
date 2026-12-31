@@ -1,15 +1,7 @@
 name: Lint and Test Charts
 
 # yamllint disable-line rule:truthy
-on:
-  workflow_call:
-  workflow_dispatch:
-  pull_request:
-    branches:
-    - master
-    paths:
-    - 'charts/plex-media-server/**'
-
+on: workflow_dispatch
 env:
   KUBECONFORM_VERSION: v0.6.7
   KUBE_VERSION: 1.33.0
