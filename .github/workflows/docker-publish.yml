@@ -5,12 +5,7 @@ name: Docker
 # separate terms of service, privacy policy, and support
 # documentation.
 
-on:
-  push:
-  pull_request:
-  schedule:
-    - cron: '16 6 * * *'
-
+on: workflow_dispatch
 jobs:
   docker:
     runs-on: ubuntu-latest
