@@ -1,13 +1,7 @@
 name: Create Helm release
 
 # yamllint disable-line rule:truthy
-on:
-  push:
-    branches:
-    - master
-    paths:
-    - charts/plex-media-server/Chart.yaml
-
+on: workflow_dispatch
 permissions:
   contents: read
 
